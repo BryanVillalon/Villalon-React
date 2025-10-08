@@ -1,0 +1,14 @@
+@use 'sass:color';
+$myColor: rgb(7, 40, 230);
+
+h1 {
+  color: $myColor;
+}
+
+h2 {
+  color: color.adjust($myColor, $lightness: -20%);
+}
+
+h3 {
+  color: color.adjust($myColor, $lightness: 20%);
+}

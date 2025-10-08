@@ -1,0 +1,18 @@
+.mybutton {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.primary {
+  color-scheme: button;
+  background-color: #007bff;
+  color: white;
+}
+
+.secondary {
+  color-scheme: button;
+  background-color: #6c757d;
+  color: white;
+}
